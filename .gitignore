@@ -1,0 +1,13 @@
+node_modules/
+/frontend/build/
+*.zip
+
+.env
+.env.*
+!.env.example
+
+/backend/conf/deploy.yml
+/backend/conf/gcs.yaml
+/backend/gcs.yaml
+*.pem
+*.key
